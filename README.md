@@ -1,6 +1,6 @@
 # robotframework-chromefortesting :ukraine:
 
-![Version](https://img.shields.io/badge/version-0.9.3-%2392C444)
+![Version](https://img.shields.io/badge/version-0.9.3-%2392C444) [![PyPI Downloads](https://static.pepy.tech/personalized-badge/robotframework-chromefortesting?period=total&units=INTERNATIONAL_SYSTEM&left_color=GREY&right_color=BLUE&left_text=downloads)](https://pepy.tech/projects/robotframework-chromefortesting)
 
 The only library for seamless setup of Chrome for Testing (CfT) in and within Robot Framework.
 
